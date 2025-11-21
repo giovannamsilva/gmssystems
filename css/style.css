@@ -78,13 +78,7 @@ body, html {
 }
 
 /* MENU MOBILE */
-.menu-mobile {
-  display: none;
-  flex-direction: column;
-  background: #fff;
-  padding: 20px;
-  border-bottom: 1px solid #eee;
-}
+
 
 .menu-mobile a {
   text-decoration: none;
@@ -92,6 +86,22 @@ body, html {
   padding: 12px 0;
   border-bottom: 1px solid #eee;
 }
+
+/* MENU MOBILE QUANDO ABERTO */
+.menu-mobile {
+  display: none;
+  flex-direction: column;
+  background: var(--cor-secundaria);
+  width: 100%;
+  padding: 20px;
+  border-bottom: 2px solid var(--cor-terciaria);
+}
+
+/* Quando ativo */
+.menu-mobile.active {
+  display: flex;
+}
+
 
 /* ==========================
       SECTION SOBRE (HERO)
